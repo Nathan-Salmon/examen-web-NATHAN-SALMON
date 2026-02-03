@@ -6,8 +6,13 @@
     <title>Supervision Réseau</title>
      <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-     <nav>
+<header>
+    <strong>MON SERVEUR</strong>
+</header>
+     
+    <nav>
         <a href="#">serveur</a>
         <a href="#">recherche</a>
         <a href="#">ajouter</a>
@@ -20,9 +25,7 @@
                     Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut eros sem, egestas eu finibus sed, rhoncus non nisl. Nam interdum dui tortor, et pharetra nibh vestibulum vel. Aliquam a tristique ligula, non suscipit quam. Curabitur cursus ultricies turpis, non pulvinar dui pulvinar sit amet. Quisque in ipsum metus. Suspendisse lobortis ligula sagittis nisi eleifend, et tincidunt sem dapibus. Aenean tempus augue at tempus fringilla. Etiam euismod sollicitudin massa, ac congue tortor sagittis sed. Curabitur ante arcu, sagittis nec urna sed, consequat ultricies felis. Integer nec egestas lectus, vitae malesuada mauris. Interdum et malesuada fames ac ante ipsum primis in faucibus. Morbi vulputate laoreet blandit. Donec eu tincidunt arcu.
                  </p>
             </h2>
-        
     </article>
- </main>
 
 <section>
     <h1>serveur web</h1>
@@ -42,10 +45,42 @@
               IP4 : 192.168.1.14 etat en ligne
          </h2>
 </section>
+
+<div id="detail" class="panneau">
+     <h4>Bienvenue sur mon site</h4>
+        <p>
+            voici les détails
+        </p>
+    <button class="bouton" id="boutonOk">OK</button>
+</div>
+
+<div id="impressionnant" class="panneau" hidden>
+    <h4>Merci!</h4>
+        <p>
+             Sed scelerisque mi luctus egestas lobortis.
+        </p>
+</div>
+
+</main>
+
 <Footer>
       <h3>
         salmon nathan 03/02/2026
      </h3>
 </Footer>
+
+<script src ="script.js"></script>
+
+<div>
+  <h2>trouve le mot</h2>
+  <search>
+    <form action="./search/">
+      <label for="movie">Trouver un mot</label>
+      <input type="search" id="mot" name="q" />
+      <button type="submit">Rechercher</button>
+    </form>
+  </search>
+</div>
+
 </body>
 </html>
